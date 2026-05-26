@@ -1,0 +1,33 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+
+}
+
+
+h1{
+    text-transform: capitalize;
+    text-decoration: underline;
+    color: rgb(30, 29, 25);
+}
+
+p{
+    width: 50%;
+    line-height: 1.6;
+}
+
+input{
+    padding: 6px;
+    border: 1px solid red;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus{
+    border: 1px solid rgb(0, 255, 55);
+}
